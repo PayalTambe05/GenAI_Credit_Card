@@ -1,0 +1,56 @@
+[
+  {
+    "intent": "kyc_status",
+    "category": "Account & Onboarding",
+    "patterns": ["kyc status", "is my kyc done", "kyc"],
+    "slots": []
+  },
+  {
+    "intent": "activate_virtual_card",
+    "category": "Account & Onboarding",
+    "patterns": ["activate virtual card", "activate my virtual card", "virtual card activate"],
+    "slots": [{"name":"card_id","pattern":"\\b\\d{4}\\b|last 4|virtual"}]
+  },
+  {
+    "intent": "track_metal_card",
+    "category": "Card Delivery",
+    "patterns": ["track metal card", "metal card status", "where is my metal card","track my metal card"],
+    "slots": [{"name":"card_type","pattern":"metal|metal card"}]
+  },
+  {
+    "intent": "check_transactions",
+    "category": "Transaction & EMI",
+    "patterns": ["recent transactions", "show transactions", "txn history", "transactions for last"],
+    "slots": [{"name":"count","pattern":"\\blast\\s(\\d+)\\b|last\\s(\\d+)|(\\d+) transactions"}]
+  },
+  {
+    "intent": "convert_to_emi",
+    "category": "Transaction & EMI",
+    "patterns": ["convert to emi", "convert txn to emi", "emi on transaction", "turn into emi"],
+    "slots": [{"name":"txn_id","pattern":"tx\\w*\\d+|txn\\s*\\d+|transaction\\s*\\d+"},{"name":"tenure","pattern":"\\b(3|6|9|12|24|36)\\b"}]
+  },
+  {
+    "intent": "generate_bill",
+    "category": "Bill & Statement",
+    "patterns": ["generate bill", "show bill", "download statement", "download bill", "statement"],
+    "slots": [{"name":"period","pattern":"this month|last month|\\b(\\w+ \\d{4})\\b"}]
+  },
+  {
+    "intent": "make_payment",
+    "category": "Repayments",
+    "patterns": ["pay my bill", "make payment", "repay now", "pay minimum", "pay full"],
+    "slots": [{"name":"amount","pattern":"\\b\\₹?\\s?(\\d{2,10}(?:\\.\\d{1,2})?)\\b|minimum|full"}]
+  },
+  {
+    "intent": "check_rewards",
+    "category": "Rewards",
+    "patterns": ["rewards", "my rewards", "points", "reward points"],
+    "slots": []
+  },
+  {
+    "intent": "block_card",
+    "category": "Card Security",
+    "patterns": ["block card", "lost card", "freeze card", "disable card", "block my card"],
+    "slots": [{"name":"card_id","pattern":"\\b\\d{4}\\b|last 4|card"}]
+  }
+]

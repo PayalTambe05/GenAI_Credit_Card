@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Payal Tambe",
+      "kyc": "VERIFIED",
+      "cards": [
+        { "id": "card_v_1234", "type": "virtual", "last4": "1234", "status": "active" },
+        { "id": "card_m_5678", "type": "metal", "last4": "5678", "status": "in_transit", "delivery": { "eta":"2025-12-12", "tracking":"TRK123456"} }
+      ],
+      "transactions": [
+        { "id": "txn1001", "amount": 549.0, "merchant": "Coffee Shop", "date": "2025-11-20" },
+        { "id": "txn1002", "amount": 12000.0, "merchant": "Electronics Store", "date": "2025-11-15" }
+      ],
+      "rewards": { "points": 1240 }
+    }
+  ],
+  "bills": [
+    { "userId":"u1", "period":"2025-11", "amount": 12450.50, "minimumDue": 1250.00, "dueDate": "2025-12-20", "generated": true }
+  ],
+  "emis": [],
+  "blockedCards": []
+}
